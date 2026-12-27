@@ -83,6 +83,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3136-valid-word](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3136-valid-word) |
 | [3498-reverse-degree-of-a-string](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -108,6 +109,7 @@
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3875-construct-uniform-parity-array-i](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -148,6 +150,7 @@
 | [2974-minimum-number-game](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/2974-minimum-number-game) |
 | [3360-stone-removal-game](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3360-stone-removal-game) |
 | [3498-reverse-degree-of-a-string](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3498-reverse-degree-of-a-string) |
+| [3894-traffic-signal-color](https://github.com/KanishkaShishodia/kanishka-profile/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
